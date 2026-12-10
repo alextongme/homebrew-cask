@@ -14,3 +14,7 @@ brew install --cask count-tongulas-eye-break
 | Cask | Description |
 |------|-------------|
 | `count-tongulas-eye-break` | Menu bar app that reminds you to rest your eyes using the 20-20-20 rule |
+
+## License
+
+[MIT](./LICENSE)
