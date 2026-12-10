@@ -1,6 +1,6 @@
 cask "count-tongulas-eye-break" do
-  version "0.16.1"
-  sha256 "4146bb1adb105b801cee2d75c75c9c57b15533a2a964136918cd97a9a1ce22f8"
+  version "0.16.2"
+  sha256 "ccc47e771be2f645be12e8692a82642aa1537e5783a194a16ddc6cb529e68eda"
 
   url "https://github.com/alextongme/count-tongulas-eye-break-releases/releases/download/v#{version}/CountTongulasEyeBreak-#{version}.zip"
   name "Count Tongula's Eye Break"
